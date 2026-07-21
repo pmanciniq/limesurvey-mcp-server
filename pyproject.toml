@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "limesurvey-mcp"
+version = "1.0.0"
+description = "MCP (Model Context Protocol) server for LimeSurvey 6's RemoteControl 2 (JSON-RPC) API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "limesurvey-ai-boost contributors" },
+]
+keywords = ["limesurvey", "mcp", "model-context-protocol", "remotecontrol", "survey"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mcp>=1.2",
+    "python-dotenv>=1.0",
+]
+
+# Entry point: this is what makes `pipx install limesurvey-mcp` leave a
+# `limesurvey-mcp-server` command on the user's PATH, with no paths or
+# modules to point at by hand from the MCP client config.
+[project.scripts]
+limesurvey-mcp-server = "limesurvey_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/pmanciniq/limesurvey-mcp-server"
+Repository = "https://github.com/pmanciniq/limesurvey-mcp-server"
+Issues = "https://github.com/pmanciniq/limesurvey-mcp-server/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/limesurvey_mcp"]
