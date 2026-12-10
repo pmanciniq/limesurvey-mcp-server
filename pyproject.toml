@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "limesurvey-mcp"
-version = "1.0.5"
+version = "1.0.0"
 description = "MCP (Model Context Protocol) server for LimeSurvey 6's RemoteControl 2 (JSON-RPC) API"
 readme = "README.md"
 requires-python = ">=3.10"
