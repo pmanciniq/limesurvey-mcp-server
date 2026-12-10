@@ -1,6 +1,6 @@
 # limesurvey-mcp
 
-*[Leer en español](./README.es.md)*
+*[Leer en español](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/README.es.md)*
 
 **MCP** (Model Context Protocol) server for LimeSurvey 6's **RemoteControl 2** JSON-RPC
 API. It exposes one MCP tool per API method (`import_survey`, `activate_survey`,
@@ -76,7 +76,7 @@ already present in the environment (Option A).
 > In LimeSurvey: **Global settings → Interfaces → RemoteControl** must be set to
 > **JSON-RPC** (this server always uses JSON, never XML-RPC).
 
-Available variables — see [`.env.example`](./.env.example) for details on each one
+Available variables — see [`.env.example`](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/.env.example) for details on each one
 (`LIMESURVEY_URL`, `LIMESURVEY_USERNAME`, `LIMESURVEY_PASSWORD`, `LIMESURVEY_AUTH_PLUGIN`,
 `LIMESURVEY_TIMEOUT`, `LIMESURVEY_VERIFY_SSL`).
 
@@ -107,16 +107,11 @@ the folder where you placed the `.env`.
 Verify the installation with the `limesurvey_connection_test` tool before operating: it
 authenticates and returns the site name and how many surveys you can see.
 
-## Security
+## Security advice
 
 - The server operates against a **real** LimeSurvey instance. `delete_survey`,
   `delete_group`, `delete_question`, `delete_response`, `delete_participants`, and
   `activate_survey` are destructive or hard to reverse.
-- `invite_participants`, `remind_participants`, and `mail_registered_participants` send
-  **real emails**.
-- The `.env` file (if you use one) contains credentials: don't commit it to version
-  control (`.gitignore` already excludes it) or share it in plain text.
-- Prefer testing against a test instance/survey before pointing at production.
 
 ## Local development
 
@@ -131,4 +126,4 @@ limesurvey-mcp-server
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/LICENSE).

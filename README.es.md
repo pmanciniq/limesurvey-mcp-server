@@ -1,6 +1,6 @@
 # limesurvey-mcp
 
-*[Read in English](./README.md)*
+*[Read in English](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/README.md)*
 
 Servidor **MCP** (Model Context Protocol) para el API **RemoteControl 2** (JSON-RPC) de
 **LimeSurvey 6**. Expone una herramienta MCP por cada método del API (`import_survey`,
@@ -76,7 +76,7 @@ están en el entorno (Opción A).
 > En LimeSurvey: **Configuración global → Interfaces → RemoteControl** debe estar en
 > **JSON-RPC** (este servidor usa siempre JSON, nunca XML-RPC).
 
-Variables disponibles — ver [`.env.example`](./.env.example) para el detalle de cada una
+Variables disponibles — ver [`.env.example`](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/.env.example) para el detalle de cada una
 (`LIMESURVEY_URL`, `LIMESURVEY_USERNAME`, `LIMESURVEY_PASSWORD`, `LIMESURVEY_AUTH_PLUGIN`,
 `LIMESURVEY_TIMEOUT`, `LIMESURVEY_VERIFY_SSL`).
 
@@ -131,4 +131,4 @@ limesurvey-mcp-server
 
 ## Licencia
 
-MIT. Ver [LICENSE](./LICENSE).
+MIT. Ver [LICENSE](https://github.com/pmanciniq/limesurvey-mcp-server/blob/main/LICENSE).

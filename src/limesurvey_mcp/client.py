@@ -126,7 +126,7 @@ class LimeSurveyClient:
                 "Content-Type": "application/json",
                 "Accept": "application/json",
                 "Connection": "close",
-                "User-Agent": "limesurvey-ai-boost-mcp/1.0",
+                "User-Agent": "limesurvey-mcp-server/1.0",
             },
             method="POST",
         )

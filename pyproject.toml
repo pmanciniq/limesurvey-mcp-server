@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "limesurvey-mcp"
-version = "1.0.0"
+version = "1.0.4"
 description = "MCP (Model Context Protocol) server for LimeSurvey 6's RemoteControl 2 (JSON-RPC) API"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "limesurvey-ai-boost contributors" },
+    { name = "Paolo Mancini", email = "paolo.mancini.q@gmail.com" },
 ]
 keywords = ["limesurvey", "mcp", "model-context-protocol", "remotecontrol", "survey"]
 classifiers = [
@@ -19,7 +19,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "mcp>=1.2",
+    "mcp>=1.2,<2.0",
     "python-dotenv>=1.0",
 ]
 
